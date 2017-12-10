@@ -6,5 +6,5 @@
 - Install  Visual C++ Redistributable for Visual Studio 2015 x86 and x64 on your Device
 - Create a Folder ex. Turanic Server
 - Put .PHAR in Folder or source (src)
-- Get start.cmd from [here](https://erkamkahriman.ml/Turanic/start.php) and put it in the same folder
+- Get start.cmd from [here](https://raw.githubusercontent.com/TuranicTeam/Turanic/master/start.cmd) and put it in the same folder
 - At Last open start.cmd
