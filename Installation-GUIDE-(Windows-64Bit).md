@@ -7,4 +7,4 @@
 - Create a Folder ex. Turanic Server
 - Put .PHAR in Folder or source (src)
 - Get start.cmd from [here](https://erkamkahriman.ml/Turanic/index.php) and put it in the same folder
-- At Last open start.cmd
+- At Last launch start.cmd
