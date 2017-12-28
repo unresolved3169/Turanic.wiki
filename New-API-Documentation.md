@@ -1,2 +1,2 @@
 ## What is new?
-* public function onCommand(CommandSender $sender, Command $cmd, string $label, array $args)
+* onCommand(CommandSender $sender, Command $command, string $label, array $args)
